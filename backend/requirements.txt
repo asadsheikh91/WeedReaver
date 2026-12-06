@@ -1,0 +1,21 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0.30
+alembic>=1.13
+psycopg[binary]>=3.2
+pydantic>=2.7
+pydantic-settings>=2.3
+email-validator>=2.1
+pyjwt>=2.8
+argon2-cffi>=23.1
+numpy>=1.26
+pyshp>=2.3
+python-multipart>=0.0.9
+httpx>=0.27
+tzdata>=2024.1
+pyodm>=1.5.13
+rasterio>=1.4.3
+rio-tiler>=9.0,<10
+# Hover-clip stabilisation + optical flow (app.analysis.vibrometry). Optional extra: torch/torchvision for RAFT.
+opencv-contrib-python-headless>=4.9
+# GonioVibroNet (ModelSegmentationEngine) also needs torch: pip install torch --index-url https://download.pytorch.org/whl/cpu
